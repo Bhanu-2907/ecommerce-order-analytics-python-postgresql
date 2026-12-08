@@ -27,8 +27,23 @@ A Python and PostgreSQL project for analyzing e-commerce orders, customer spendi
 1. Install `psycopg`:
    ```bash
    pip install "psycopg[binary]"
+   ```
 
+2. Set your PostgreSQL credentials (or update `DB_CONFIG` in `ecommerce_analytics.py`):
+   ```bash
+   export DB_NAME="postgres"
+   export DB_USER="postgres"
+   export DB_PASSWORD="your_password"
+   ```
 
+3. Run the script:
+   ```bash
+   python ecommerce_analytics.py
+   ```
+
+## Sample Output
+
+```text
 Tables and sample records ready.
 
 --- 1. Order & Payment Details ---
@@ -37,8 +52,8 @@ Priya Reddy | Order #302 (2026-01-06, Pending) | Credit Card: Rs.26599.98 [Paid]
 Kiran Kumar | Order #303 (2026-01-07, Shipped) | Debit Card: Rs.13999.50 [Paid]
 Kiran Kumar | Order #303 (2026-01-07, Shipped) | Debit Card: Rs.7500.00 [Paid]
 Sneha Patel | Order #304 (2026-01-08, Processing) | UPI: Rs.9998.00 [Pending]
-Arjun Rao   | Order #305 (2026-01-09, Delivered) | Net Banking: Rs.22999.98 [Paid]
-Arjun Rao   | Order #305 (2026-01-09, Delivered) | Net Banking: Rs.55000.00 [Refunded]
+Arjun Rao | Order #305 (2026-01-09, Delivered) | Net Banking: Rs.22999.98 [Paid]
+Arjun Rao | Order #305 (2026-01-09, Delivered) | Net Banking: Rs.55000.00 [Refunded]
 Divya Sharma | Order #306 (2026-01-10, Cancelled) | Cash: Rs.1299.00 [Failed]
 Vijay Kumar | Order #307 (2026-01-11, Delivered) | Credit Card: Rs.85000.00 [Paid]
 Ananya Reddy | Order #308 (2026-01-12, Pending) | UPI: Rs.3798.00 [Paid]
@@ -110,3 +125,4 @@ ID 9 | Rohit Verma | Paid: Rs.0 | Tier: Inactive
 ID 10 | Pooja Singh | Paid: Rs.0 | Tier: Inactive
 ID 11 | Sandeep Rao | Paid: Rs.0 | Tier: Inactive
 ID 13 | Varun Teja | Paid: Rs.0 | Tier: Inactive
+```
